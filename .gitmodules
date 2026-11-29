@@ -426,3 +426,7 @@
 [submodule "panelsplus.koplugin"]
 	path = panelsplus.koplugin
 	url = https://github.com/KristanLaimon/PanelsPlus.git
+[submodule "mahjong.koplugin"]
+	path = mahjong.koplugin
+	url = https://github.com/Quad-Plex/komahjong-solitaire.git
+	branch = koreader-contrib
