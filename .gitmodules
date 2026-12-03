@@ -430,3 +430,7 @@
 	path = mahjong.koplugin
 	url = https://github.com/Quad-Plex/komahjong-solitaire.git
 	branch = koreader-contrib
+[submodule "lectorincho.koplugin"]
+	path = lectorincho.koplugin
+	url = https://github.com/paranormalm/LIncho.koplugin.git
+	branch = koreader-contrib
