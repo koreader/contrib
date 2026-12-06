@@ -434,3 +434,7 @@
 	path = lectorincho.koplugin
 	url = https://github.com/paranormalm/LIncho.koplugin.git
 	branch = koreader-contrib
+[submodule "ondevicetranslate.koplugin"]
+	path = ondevicetranslate.koplugin
+	url = https://github.com/asxelot/ondevicetranslate.koplugin.git
+	branch = main
