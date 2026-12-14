@@ -438,3 +438,6 @@
 	path = ondevicetranslate.koplugin
 	url = https://github.com/asxelot/ondevicetranslate.koplugin.git
 	branch = main
+[submodule "cmdpalette.koplugin"]
+	path = cmdpalette.koplugin
+	url = https://github.com/so1e1/koreader-command-palette.git
