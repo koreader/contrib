@@ -441,3 +441,6 @@
 [submodule "cmdpalette.koplugin"]
 	path = cmdpalette.koplugin
 	url = https://github.com/so1e1/koreader-command-palette.git
+[submodule "whereabouts.koplugin"]
+	path = whereabouts.koplugin
+	url = https://github.com/kar1walsh/whereabouts.koplugin.git
