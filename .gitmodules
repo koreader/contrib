@@ -444,3 +444,6 @@
 [submodule "whereabouts.koplugin"]
 	path = whereabouts.koplugin
 	url = https://github.com/kar1walsh/whereabouts.koplugin.git
+[submodule "librarysync.koplugin"]
+	path = librarysync.koplugin
+	url = https://github.com/inkbound-tools/librarysync.koplugin.git
