@@ -447,3 +447,6 @@
 [submodule "librarysync.koplugin"]
 	path = librarysync.koplugin
 	url = https://github.com/inkbound-tools/librarysync.koplugin.git
+[submodule "gitnotes.koplugin"]
+	path = gitnotes.koplugin
+	url = https://github.com/artengin/gitnotes.koplugin.git
