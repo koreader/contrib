@@ -450,3 +450,6 @@
 [submodule "gitnotes.koplugin"]
 	path = gitnotes.koplugin
 	url = https://github.com/artengin/gitnotes.koplugin.git
+[submodule "murdermystery.koplugin"]
+	path = murdermystery.koplugin
+	url = https://github.com/RandomLegendary/murdermystery.koplugin.git
