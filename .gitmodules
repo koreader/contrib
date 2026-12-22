@@ -453,3 +453,7 @@
 [submodule "murdermystery.koplugin"]
 	path = murdermystery.koplugin
 	url = https://github.com/RandomLegendary/murdermystery.koplugin.git
+[submodule "paperknight.koplugin"]
+	path = paperknight.koplugin
+	url = https://github.com/corentingi/paperknight.git
+	branch = koreader-contrib
