@@ -457,3 +457,6 @@
 	path = paperknight.koplugin
 	url = https://github.com/corentingi/paperknight.git
 	branch = koreader-contrib
+[submodule "infodock.koplugin"]
+	path = infodock.koplugin
+	url = https://github.com/aadityasahoo24/infodock.koplugin.git
