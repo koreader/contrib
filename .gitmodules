@@ -460,3 +460,6 @@
 [submodule "infodock.koplugin"]
 	path = infodock.koplugin
 	url = https://github.com/aadityasahoo24/infodock.koplugin.git
+[submodule "zensudoku.koplugin"]
+	path = zensudoku.koplugin
+	url = https://github.com/DeadlySunset/zensudoku.koplugin.git
