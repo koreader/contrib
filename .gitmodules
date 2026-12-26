@@ -466,3 +466,6 @@
 [submodule "FloatDict.koplugin"]
 	path = FloatDict.koplugin
 	url = https://github.com/imanubdesigner/FloatDict.koplugin.git
+[submodule "portolan.koplugin"]
+	path = portolan.koplugin
+	url = https://github.com/wesleysmyth/portolan.koplugin.git
