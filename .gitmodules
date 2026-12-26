@@ -463,3 +463,6 @@
 [submodule "zensudoku.koplugin"]
 	path = zensudoku.koplugin
 	url = https://github.com/DeadlySunset/zensudoku.koplugin.git
+[submodule "FloatDict.koplugin"]
+	path = FloatDict.koplugin
+	url = https://github.com/imanubdesigner/FloatDict.koplugin.git
