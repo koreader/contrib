@@ -469,3 +469,6 @@
 [submodule "portolan.koplugin"]
 	path = portolan.koplugin
 	url = https://github.com/wesleysmyth/portolan.koplugin.git
+[submodule "tapadura.koplugin"]
+	path = tapadura.koplugin
+	url = https://github.com/sandyeveliz/tapadura.koplugin.git
