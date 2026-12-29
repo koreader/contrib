@@ -472,3 +472,6 @@
 [submodule "tapadura.koplugin"]
 	path = tapadura.koplugin
 	url = https://github.com/sandyeveliz/tapadura.koplugin.git
+[submodule "comicassistant.koplugin"]
+	path = comicassistant.koplugin
+	url = https://github.com/eznas/comicassistant.koplugin
