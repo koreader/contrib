@@ -475,3 +475,6 @@
 [submodule "comicassistant.koplugin"]
 	path = comicassistant.koplugin
 	url = https://github.com/eznas/comicassistant.koplugin
+[submodule "protichhobi.koplugin"]
+	path = protichhobi.koplugin
+	url = https://github.com/musavvirahmed/protichhobi.koplugin.git
